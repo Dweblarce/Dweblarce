@@ -13,9 +13,11 @@
   <a href="mailto:dweblarce85@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://larce.cl" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-larce.cl-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portafolio" />
-  </a>
+<!--
+<a href="https://larce.cl" target="_blank">
+  <img src="https://img.shields.io/badge/Portafolio-larce.cl-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portafolio" />
+</a>
+-->
 </p>
 
 ---
@@ -62,4 +64,4 @@ Ingeniero de Software Senior con **+6 años de experiencia** desarrollando soluc
 
 - **Ubicación:** Santiago, Chile (Disponible Remoto / Híbrido)
 - **LinkedIn:** [linkedin.com/in/luciano-arce-25b131262](https://www.linkedin.com/in/luciano-arce-25b131262/)
-- **Correo:** [dweblarce85@gmail.com](mailto:dweblarce85@gmail.com)
+- **Correo:** [newprogramadores@gmail.com](mailto:newprogramadores@gmail.com)
