@@ -1,6 +1,6 @@
 <!-- Banner Superior (sube tu imagen como banner.png en este mismo repositorio) -->
 <p align="center">
-  <img src="./banner.png" alt="Luciano Arce - Senior Mobile & Full Stack Engineer" width="100%" />
+  <img src="./banner.jpeg" alt="Luciano Arce - Senior Mobile & Full Stack Engineer" width="100%" />
 </p>
 
 <h1 align="center">Hola, soy Luciano Arce 👋</h1>
