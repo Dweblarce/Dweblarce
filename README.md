@@ -1,60 +1,65 @@
-<div align="center">
-<h1 align="center">Hola, soy <a href="https://aristi.dev">Luciano </a> 👋</h1>
-</div>
-<img src="banner.jfif"width="100%" alt="Banner de Luciano">
+<!-- Banner Superior (sube tu imagen como banner.png en este mismo repositorio) -->
+<p align="center">
+  <img src="./banner.png" alt="Luciano Arce - Senior Mobile & Full Stack Engineer" width="100%" />
+</p>
 
-## Senior Mobile Engineer (Android & Kotlin) & Full Stack 🚀
+<h1 align="center">Hola, soy Luciano Arce 👋</h1>
+<h3 align="center">Senior Mobile & Full Stack Engineer | Android · Flutter · React Native · Java Spring Boot · Node.js</h3>
 
-Ingeniero de software con más de 6 años de experiencia transformando requerimientos de negocio complejos en soluciones móviles y web de alto rendimiento. Especializado en el ecosistema **Android nativo y Kotlin Multiplatform (KMP)**, con una sólida trayectoria liderando el desarrollo de **4 aplicaciones móviles de alta criticidad** en los sectores de logística, seguridad operativa, telecomunicaciones y operaciones en terreno.
+<p align="center">
+  <a href="https://www.linkedin.com/in/luciano-arce-25b131262/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dweblarce85@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://larce.cl" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio-larce.cl-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portafolio" />
+  </a>
+</p>
 
 ---
 
-### 🛠 Mi Stack Tecnológico Principal
+### 👨‍💻 Sobre mí
+
+Ingeniero de Software Senior con **+6 años de experiencia** desarrollando soluciones móviles nativas/multiplataforma y arquitecturas backend escalables para sectores de **logística, seguridad operativa y telecomunicaciones**.
+
+- 🔭 **Actualidad:** Consultor y desarrollador independiente (**Freelance**) desde julio de 2026, creando herramientas propias en **Python, Node.js y Kotlin**, y disponible para roles **Full-Time** (remoto o híbrido).
+- 🌱 **En aprendizaje continuo:** Practicando inglés todos los días y con comprensión de portugués.
+- ⚡ **Enfoque:** Soluciones robustas, APIs de alto rendimiento, sistemas offline-first y automatización de flujos.
+
+---
+
+### 🛠️ Mi Stack Tecnológico Principal
 
 | Capa | Tecnologías |
 | :--- | :--- |
-| **Mobile Core & KMP** | Kotlin, Jetpack Compose, Coroutines, Flow / StateFlow, KMP, Flutter, Android SDK, Room, SQLite |
-| **Arquitectura & Calidad** | Clean Architecture, MVVM, MVI, Inyección de Dependencias (Hilt / Koin), Principios SOLID, Unit/Integration Testing (JUnit 5, MockK) |
-| **Seguridad & Auth** | OAuth2 / OIDC, Autenticación Biométrica (Rostro/Huella), PIN Auth, EncryptedSharedPreferences, R8/ProGuard |
-| **Backend & Cloud** | Node.js (NestJS / Express), Spring Boot (Java), REST & SOAP APIs, PostgreSQL, SQL Server, AWS, GCP, Firebase Suite |
-| **DevOps & Herramientas** | Gradle, Docker, GitFlow, GitHub Actions, CI/CD, Azure DevOps |
+| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) **KMP · Room · SQLite** |
+| **Backend & APIs** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) **REST · GraphQL** |
+| **Frontend Web** | ![React](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Bases de Datos & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
-### 📱 Mis 4 Aplicaciones Clave en Producción (Experiencia Kotlin)
+### 🚀 Proyectos Personales Destacados
 
-1. **App de Logística, Bodega y Picking Empresa de Retail y Distribución Logística (Confidencial)**
-   * **Descripción:** Solución móvil nativa en Kotlin / KMP orientada a la optimización de procesos operativos, gestión de inventario y control de rutas en bodegas nacionales.
-   * **Stack:** Kotlin, KMP, Jetpack Compose, PostgreSQL, GCP, Node.js.
-   * **Logro:** Integración exitosa de hardware de impresión local con pockets operacionales y sincronización robusta de datos bajo un enfoque *offline-first*.
-
-2. **App de Seguridad Operativa y Control de Acceso - 2,000+ Guardias (Icov S.A.)**
-   * **Descripción:** Aplicación de seguridad de alta demanda utilizada por miles de usuarios activos a nivel nacional.
-   * **Stack:** Kotlin, Jetpack Compose, Firebase, Google Maps API, Azure DevOps.
-   * **Logro:** Incorporación de autenticación biométrica (reconocimiento facial), login con PIN de seguridad, geolocalización en tiempo real y migración exitosa desde sistemas legacy mejorando la estabilidad en un 40%.
-
-3. **Módulos Logísticos Offline-First (ACL S.A.) (Cliente: Chilexpress)**
-   * **Descripción:** Desarrollo de arquitectura modular orientada a la persistencia local de datos en entornos con conectividad intermitente.
-   * **Stack:** Kotlin, Clean Architecture, MVVM, Room, SQLite, Gradle.
-   * **Logro:** Refactorización y estructuración avanzada de bases de datos locales para garantizar cero pérdida de información operativa en terreno.
-
-4. **App Crítica para Técnicos en Terreno - Movistar (SIMPLEDATA S.A.)**
-   * **Descripción:** Aplicación de alta complejidad para la gestión de órdenes de trabajo (OT) e infraestructura de telecomunicaciones.
-   * **Stack:** Kotlin, APIs REST y SOAP, WebServices, WifiDesigner, Firestore, MariaDB.
-   * **Logro:** Integración de flujos avanzados de GPS, validación con clientes al cerrar OTs, centralización de cobertura de red y mantenimiento preventivo antes de pases a producción.
+- **`cv_maestro_analisis_python`**: Plataforma desarrollada en **Python, SQLite y Gemini AI (`gemini-3.5-flash`)** para calcular compatibilidad ATS de currículums y guiar mejoras de experiencia profesional.
+- **`Mortal Kombat Engine`**: Motor de juego de peleas construido en **Python y Pygame** con programación orientada a objetos, detección de colisiones, animaciones cuadro a cuadro y gestión de estados.
+- **Herramientas de Productividad (Node.js / Python)**: Gestores CRUD de rutinas diarias, registro de horas trabajadas y bot de asistencia en Node.js con base de datos local persistente.
 
 ---
 
-### 🎮 Proyectos Personales / Experimentales
+### 📊 Estadísticas de GitHub
 
-* 🐍 **[Mortal Kombat Engine](https://github.com/Dweblarce/Mortal-Kombat-Python):** Motor de lucha desarrollado en Python/Pygame, aplicando programación orientada a objetos, sistemas de colisiones, animaciones por frames y gestión de estados de personajes.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dweblarce&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub de Dweblarce" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dweblarce&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lenguajes más usados por Dweblarce" height="165" />
+</p>
 
 ---
 
 ### 📫 Contacto
 
-* **LinkedIn:** [Luciano Arce](https://www.linkedin.com/in/luciano-arce-25b131262/)
-* **Email:** newprogramadores@gmail.com
-
----
-*"Construyendo el mañana, una línea de código a la vez."*
+- **Ubicación:** Santiago, Chile (Disponible Remoto / Híbrido)
+- **LinkedIn:** [linkedin.com/in/luciano-arce-25b131262](https://www.linkedin.com/in/luciano-arce-25b131262/)
+- **Correo:** [dweblarce85@gmail.com](mailto:dweblarce85@gmail.com)
